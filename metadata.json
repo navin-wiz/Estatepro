@@ -1,0 +1,7 @@
+{
+  "name": "EstatePro AI - Broker Sales Assistant",
+  "description": "High-converting real estate listing generator, lead scoring, and automated follow-up assistant for brokers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
